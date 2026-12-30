@@ -1,0 +1,12 @@
+{
+  "features": {
+    "dur": 0.921987,
+    "sbytes": 1280,
+    "dbytes": 0,
+    "smean": 64,
+    "ct_srv_dst": 1,
+    "ct_srv_src": 1,
+    "state": "INT",
+    "service": "-"
+  }
+}

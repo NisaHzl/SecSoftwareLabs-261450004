@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hibrit Network IDS</title>
+  <link rel="icon" href="/sayfa/simge.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/sayfa/stil.css">
+  <script>document.documentElement.dataset.theme = localStorage.getItem("tema") ?? "siyah";</script>
+  <script type="module" src="/sayfa/sayfa.js"></script>
+</head>
+<body data-at="acilis">
+  <header>
+    <button id="brand" type="button">Hibrit Network IDS</button>
+    <button id="info" type="button">Açıklamalar</button>
+    <button id="theme" type="button"></button>
+    <button id="full" type="button">Tam ekran</button>
+  </header>
+  <nav id="tree" aria-label="Dosya ağacı"></nav>          <!-- solda duran ağaç, adımlarda görünür -->
+  <main id="page"></main>
+  <section id="log" aria-live="polite"></section>         <!-- hangi dosya ne yaptı, kaç saniye sürdü -->
+  <footer>
+    <button id="back" type="button">Geri</button>
+    <button id="next" type="button">Devam</button>
+  </footer>
+  <aside id="notes" hidden></aside>
+  <noscript>Bu sayfa JavaScript olmadan çalışmaz.</noscript>
+</body>
+</html>

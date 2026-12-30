@@ -1,0 +1,83 @@
+{
+  "algorithms": [
+    "logistic_regression",
+    "decision_tree",
+    "random_forest"
+  ],
+  "best_model": "random_forest",
+  "features": [
+    "dur",
+    "sbytes",
+    "dbytes",
+    "smean",
+    "sttl",
+    "ct_srv_dst",
+    "ct_srv_src",
+    "state",
+    "service"
+  ],
+  "rule_features": [
+    "dbytes",
+    "spkts",
+    "sttl",
+    "state"
+  ],
+  "test_rows": 82332,
+  "test_results": {
+    "rule_based": {
+      "accuracy": 0.7837,
+      "precision": 0.7211,
+      "recall": 0.9902,
+      "f1": 0.8345,
+      "fpr": 0.4694,
+      "tp": 44890,
+      "fp": 17366,
+      "fn": 442,
+      "tn": 19634
+    },
+    "logistic_regression": {
+      "accuracy": 0.7882,
+      "precision": 0.7397,
+      "recall": 0.9494,
+      "f1": 0.8316,
+      "fpr": 0.4093,
+      "tp": 43040,
+      "fp": 15143,
+      "fn": 2292,
+      "tn": 21857
+    },
+    "decision_tree": {
+      "accuracy": 0.8631,
+      "precision": 0.828,
+      "recall": 0.9483,
+      "f1": 0.8841,
+      "fpr": 0.2413,
+      "tp": 42987,
+      "fp": 8927,
+      "fn": 2345,
+      "tn": 28073
+    },
+    "random_forest": {
+      "accuracy": 0.8675,
+      "precision": 0.8235,
+      "recall": 0.9664,
+      "f1": 0.8893,
+      "fpr": 0.2537,
+      "tp": 43811,
+      "fp": 9388,
+      "fn": 1521,
+      "tn": 27612
+    },
+    "hybrid": {
+      "accuracy": 0.8415,
+      "precision": 0.7835,
+      "recall": 0.984,
+      "f1": 0.8724,
+      "fpr": 0.3332,
+      "tp": 44606,
+      "fp": 12327,
+      "fn": 726,
+      "tn": 24673
+    }
+  }
+}

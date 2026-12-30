@@ -1,0 +1,14 @@
+{
+  "features": {
+    "dur": 0.409782,
+    "sbytes": 852,
+    "dbytes": 1336,
+    "smean": 85,
+    "sttl": 62,
+    "ct_srv_dst": 2,
+    "ct_srv_src": 2,
+    "state": "FIN",
+    "service": "http",
+    "spkts": 10
+  }
+}
